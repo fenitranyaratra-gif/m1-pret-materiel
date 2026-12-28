@@ -1,16 +1,16 @@
 # Journal de la séance 4 : MVC fait maison
 
 
-|                                |                                          |
-| ------------------------------ | ---------------------------------------- |
-| **Numéro ETU**                | ETU003577                                |
-| **Nom et prénom**             | RAKOTOARISON Fenitra Ny Aratra           |
-| **Date**                       | 28/12/2026                               |
-| **Durée réelle**             |                                          |
-| **Dépôt public**             |                                          |
-| **Chemin de ce journal**       | `journal/seance-04/journal-seance-04.md` |
-| **Dernier commit**             |                                          |
-| **Système et version de PHP** |                                          |
+|                                |                                                         |
+| ------------------------------ | ------------------------------------------------------- |
+| **Numéro ETU**                | ETU003577                                               |
+| **Nom et prénom**             | RAKOTOARISON Fenitra Ny Aratra                          |
+| **Date**                       | 28/12/2026                                              |
+| **Durée réelle**             | 5h                                                      |
+| **Dépôt public**             | https://github.com/fenitranyaratra-gif/m1-pret-materiel |
+| **Chemin de ce journal**       | `journal/seance-04/journal-seance-04.md`                |
+| **Dernier commit**             | 28/12/2026 a 16h                                        |
+| **Système et version de PHP** | Windows PHP 8.3.38                                      |
 
 ---
 
