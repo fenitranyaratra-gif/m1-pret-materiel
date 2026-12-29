@@ -1,0 +1,17 @@
+{
+  "name": "etu003577/pret-materiel",
+  "authors": [
+    {
+      "name": "Fenitra Rakotoarison",
+      "email": "fenitranyaratra@gmail.com"
+    }
+  ],
+  "require": {
+    "flightphp/core": "^3.19"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/"
+    }
+  }
+}
