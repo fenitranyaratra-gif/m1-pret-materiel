@@ -1,0 +1,24 @@
+
+# Git
+.git/
+.gitignore
+
+# Dépendances
+vendor/
+
+# Bases de données locales
+data/*.sqlite
+
+# Docker
+Dockerfile
+docker-compose*.yml
+docker-compose*.yaml
+
+# Environnement
+.env
+.env.*
+!.env.example
+
+# Éditeurs
+.vscode/
+.idea/
