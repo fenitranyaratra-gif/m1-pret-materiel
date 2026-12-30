@@ -9,7 +9,7 @@
 | **Durée réelle**                         | 4h                                                      |
 | **Dépôt public**                         | https://github.com/fenitranyaratra-gif/m1-pret-materiel |
 | **Chemin de ce journal**                   | `journal/seance-06/journal-seance-06.md`                |
-| **Dernier commit**                         | 29/12/2026 a 16h15                                      |
+| **Dernier commit**                         | 30/12/2026 a 12h25                                      |
 | **Système et version de Composer et PHP** | Windows PHP 8.3.38                                      |
 
 ---
@@ -21,11 +21,11 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 | Compétence                                              | 1  | 2  | 3  | 4  |
 | -------------------------------------------------------- | -- | -- | -- | -- |
-| Lancer et arrêter un conteneur                          | ☐ | ☐ | ☐ | ☐ |
-| Lire un`Dockerfile`                                      | ☐ | ☐ | ☐ | ☐ |
-| Écrire un fichier Docker Compose                        | ☐ | ☐ | ☐ | ☐ |
-| Utiliser un volume pour conserver des données           | ☐ | ☐ | ☐ | ☐ |
-| Configurer une application par variables d'environnement | ☐ | ☐ | ☐ | ☐ |
+| Lancer et arrêter un conteneur                          | ☐ | ☑ | ☐ | ☐ |
+| Lire un`Dockerfile`                                      | ☐ | ☑ | ☐ | ☐ |
+| Écrire un fichier Docker Compose                        | ☑ | ☐ | ☐ | ☐ |
+| Utiliser un volume pour conserver des données           | ☐ | ☑ | ☐ | ☐ |
+| Configurer une application par variables d'environnement | ☐ | ☑ | ☐ | ☐ |
 
 Notez le résultat de `docker --version` et de `docker run hello-world`, ou le message d'erreur exact en cas d'échec.
 
@@ -230,11 +230,11 @@ Il permet d'exclure certains fichiers et dossiers du contexte de construction Do
 
 | Compétence                                              | 1  | 2  | 3  | 4  |
 | -------------------------------------------------------- | -- | -- | -- | -- |
-| Lancer et arrêter un conteneur                          | ☐ | ☐ | ☐ | ☐ |
-| Lire un`Dockerfile`                                      | ☐ | ☐ | ☐ | ☐ |
-| Écrire un fichier Docker Compose                        | ☐ | ☐ | ☐ | ☐ |
-| Utiliser un volume pour conserver des données           | ☐ | ☐ | ☐ | ☐ |
-| Configurer une application par variables d'environnement | ☐ | ☐ | ☐ | ☐ |
+| Lancer et arrêter un conteneur                          | ☐ | ☐ | ☑ | ☐ |
+| Lire un`Dockerfile`                                      | ☐ | ☐ | ☑ | ☐ |
+| Écrire un fichier Docker Compose                        | ☐ | ☐ | ☑ | ☐ |
+| Utiliser un volume pour conserver des données           | ☐ | ☐ | ☑ | ☐ |
+| Configurer une application par variables d'environnement | ☐ | ☐ | ☑ | ☐ |
 
 ---
 
